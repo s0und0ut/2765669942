@@ -2829,7 +2829,6 @@
 /ip firewall address-list add list=geoip_blocked address=103.255.208.0/23
 /ip firewall address-list add list=geoip_blocked address=103.255.212.0/22
 /ip firewall address-list add list=geoip_blocked address=103.255.228.0/22
-/ip firewall address-list add list=geoip_blocked address=104.167.16.0/24
 /ip firewall address-list add list=geoip_blocked address=106.0.0.0/24
 /ip firewall address-list add list=geoip_blocked address=106.0.2.0/23
 /ip firewall address-list add list=geoip_blocked address=106.0.4.0/22
@@ -7880,6 +7879,7 @@
 /ip firewall address-list add list=geoip_blocked address=91.193.236.0/22
 /ip firewall address-list add list=geoip_blocked address=91.193.240.0/22
 /ip firewall address-list add list=geoip_blocked address=91.194.2.0/23
+/ip firewall address-list add list=geoip_blocked address=91.194.11.0/24
 /ip firewall address-list add list=geoip_blocked address=91.194.12.0/23
 /ip firewall address-list add list=geoip_blocked address=91.194.16.0/23
 /ip firewall address-list add list=geoip_blocked address=91.194.58.0/23
@@ -8618,9 +8618,7 @@
 /ip firewall address-list add list=geoip_blocked address=91.226.104.0/22
 /ip firewall address-list add list=geoip_blocked address=91.226.116.0/24
 /ip firewall address-list add list=geoip_blocked address=91.226.120.0/22
-/ip firewall address-list add list=geoip_blocked address=91.226.128.0/21
-/ip firewall address-list add list=geoip_blocked address=91.226.136.0/23
-/ip firewall address-list add list=geoip_blocked address=91.226.140.0/22
+/ip firewall address-list add list=geoip_blocked address=91.226.128.0/20
 /ip firewall address-list add list=geoip_blocked address=91.226.148.0/22
 /ip firewall address-list add list=geoip_blocked address=91.226.152.0/22
 /ip firewall address-list add list=geoip_blocked address=91.226.161.0/24
@@ -20099,6 +20097,8 @@
 /ip firewall address-list add list=geoip_blocked address=151.158.246.0/24
 /ip firewall address-list add list=geoip_blocked address=151.158.248.0/23
 /ip firewall address-list add list=geoip_blocked address=151.158.254.0/23
+/ip firewall address-list add list=geoip_blocked address=151.172.2.0/23
+/ip firewall address-list add list=geoip_blocked address=151.172.6.0/23
 /ip firewall address-list add list=geoip_blocked address=151.185.32.0/19
 /ip firewall address-list add list=geoip_blocked address=152.52.0.0/16
 /ip firewall address-list add list=geoip_blocked address=152.56.0.0/14
