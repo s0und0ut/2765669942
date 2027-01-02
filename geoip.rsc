@@ -20099,6 +20099,7 @@
 /ip firewall address-list add list=geoip_blocked address=151.158.254.0/23
 /ip firewall address-list add list=geoip_blocked address=151.172.2.0/23
 /ip firewall address-list add list=geoip_blocked address=151.172.6.0/23
+/ip firewall address-list add list=geoip_blocked address=151.172.10.0/23
 /ip firewall address-list add list=geoip_blocked address=151.185.32.0/19
 /ip firewall address-list add list=geoip_blocked address=152.52.0.0/16
 /ip firewall address-list add list=geoip_blocked address=152.56.0.0/14
